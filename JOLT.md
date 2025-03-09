@@ -1,6 +1,7 @@
 Примеры решения некоторых задач можно найти на [канале сообщества](https://github.com/vomikan/NiFi_Lab/wiki/t.me/nifiusers) по хештегу #JOLT
 
 Полезные ссылки:
+
 [JOLT Guide](https://lucabiscotti.github.io/jolt-guide.github.io/)
 
 [Jolt Transform Demo Using](https://jolt-demo.appspot.com/)
